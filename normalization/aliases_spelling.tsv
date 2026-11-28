@@ -1,0 +1,54 @@
+# variant	canonical	class	count_in_mining	note — token-level on khammoon tokens (exact token or 2-token span), applied to both sides
+มั้ย	ไหม	particle	8873	question particle, colloquial spelling
+ใช่มั้ย	ใช่ไหม	particle	-	fused form
+มั้ยฮะ	ไหมฮะ	particle	73	fused form
+มั้ยครับ	ไหมครับ	particle	-	fused form
+มั้ยคะ	ไหมคะ	particle	-	fused form
+อ่ะ	อะ	particle	541	final particle, tone-mark variant
+อ่ะนะ	อะนะ	particle	76	fused
+อ่ะครับ	อะครับ	particle	70	fused
+อ่ะค่ะ	อะค่ะ	particle	-	fused
+อ่ะคะ	อะคะ	particle	-	fused
+หรอ	เหรอ	particle	214	question particle variant
+รึ	หรือ	particle	309	colloquial spelling of หรือ
+รึยัง	หรือยัง	particle	60	fused
+รึเปล่า	หรือเปล่า	particle	-	fused
+เค้า	เขา	pronoun	189	colloquial spelling (เค้าโครง is a different token and is not touched)
+เนี้ย	เนี่ย	particle	136	tone-mark variant
+น่ะ	นะ	particle	81	tone-mark variant
+ล่ะ	ละ	particle	20	tone-mark variant
+ซิ	สิ	particle	19	spelling variant
+ซัก	สัก	spelling	420	สักหน่อย / ซักหน่อย
+พึ่ง	เพิ่ง	spelling	65	colloquial spelling
+ไหร่	ไร	spelling	53	เท่าไหร่ / เท่าไร
+เท่าไหร่	เท่าไร	spelling	-	fused
+ยังไง	อย่างไร	colloquial	41	spoken contraction
+งี้	อย่างนี้	colloquial	25	spoken contraction
+งั้น	อย่างนั้น	colloquial	-	spoken contraction
+ตัง	ตังค์	spelling	13	money, colloquial
+สมมุติ	สมมติ	spelling	88	both accepted spellings
+วิกฤติ	วิกฤต	spelling	60	both accepted spellings
+กรมธรรม	กรมธรรม์	spelling	50	missing karan
+อุโมง	อุโมงค์	spelling	49	missing ค์
+เช็ค	เช็ก	loan	943	Royal Institute เช็ก vs common เช็ค
+แอพ	แอป	loan	67	app
+ช้อปปิ้ง	ช็อปปิง	loan	48	shopping
+แบงค์	แบงก์	loan	33	bank
+โปรโมชั่น	โปรโมชัน	loan	31	promotion
+สตาร์ท	สตาร์ต	loan	24	start
+เทคนิค	เทคนิก	loan	14	technic
+ดิจิทัล	ดิจิตอล	loan	14	digital
+เอสซีบี	scb	loan	86	brand (the loanword table then maps to one form)
+แอสซีบี	scb	loan	63	brand, variant
+พร้อมเพย์	promptpay	loan	56	brand
+%	เปอร์เซ็นต์	symbol	170	spoken form
+-	ขีด	symbol	245	hyphen read aloud in account numbers
+เอิ่ม	เอ่อ	filler	79	hesitation; optional layer
+อ่า	เอ่อ	filler	60	hesitation; optional layer
+เออ	เอ่อ	filler	15	hesitation; optional layer
+อย่างงี้	อย่างนี้	colloquial	-	fused (avoid อย่าง+งี้ -> อย่างอย่างนี้)
+อย่างงั้น	อย่างนั้น	colloquial	-	fused
+ยังงี้	อย่างนี้	colloquial	-	fused
+ยังงั้น	อย่างนั้น	colloquial	-	fused
+แบบงี้	แบบนี้	colloquial	-	fused
+แบบงั้น	แบบนั้น	colloquial	-	fused

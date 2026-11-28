@@ -1,0 +1,1290 @@
+[
+ {
+  "file": "results/hyps/contextasr/azure-ai-speech-phrase-list/bias@50.jsonl",
+  "n": 2062,
+  "raw": 7.692456845768545,
+  "raw_capped": 7.5814110611348084,
+  "norm": 4.652675143061375
+ },
+ {
+  "file": "results/hyps/contextasr/azure-ai-speech-phrase-list/bias@500.jsonl",
+  "n": 2062,
+  "raw": 7.729019869215439,
+  "raw_capped": 7.617974084581702,
+  "norm": 4.692753702771458
+ },
+ {
+  "file": "results/hyps/contextasr/azure-ai-speech-phrase-list/none.jsonl",
+  "n": 2062,
+  "raw": 8.480356798379256,
+  "raw_capped": 8.36931101374552,
+  "norm": 5.023543091889473
+ },
+ {
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/bias@0.jsonl",
+  "n": 1678,
+  "raw": 4.236931347352494,
+  "raw_capped": 4.164868185364649,
+  "norm": 1.8869023306557087
+ },
+ {
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/bias@50.jsonl",
+  "n": 2062,
+  "raw": 4.998582819871978,
+  "raw_capped": 4.887457134179547,
+  "norm": 2.7618967355308337
+ },
+ {
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/bias@500.jsonl",
+  "n": 2062,
+  "raw": 6.374662796536658,
+  "raw_capped": 6.322180168950726,
+  "norm": 3.2515935530287776
+ },
+ {
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/dis@50.jsonl",
+  "n": 2062,
+  "raw": 8.101704679839775,
+  "raw_capped": 7.990578994147343,
+  "norm": 3.9617827032068464
+ },
+ {
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/none.jsonl",
+  "n": 2062,
+  "raw": 7.511120282060931,
+  "raw_capped": 7.4545409092836925,
+  "norm": 3.569031239747947
+ },
+ {
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/bias@0.jsonl",
+  "n": 1678,
+  "raw": 10.586657412675128,
+  "raw_capped": 7.729170908379356,
+  "norm": 5.59614899460559
+ },
+ {
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/bias@50.jsonl",
+  "n": 2062,
+  "raw": 8.69818514969844,
+  "raw_capped": 8.188426081288522,
+  "norm": 5.856013999753922
+ },
+ {
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/bias@500.jsonl",
+  "n": 2062,
+  "raw": 1541.2414410982155,
+  "raw_capped": 60.625257291356114,
+  "norm": 59.280488199108504
+ },
+ {
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/dis@50.jsonl",
+  "n": 2062,
+  "raw": 11.858520609045524,
+  "raw_capped": 11.659507344510452,
+  "norm": 8.251396842984212
+ },
+ {
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/none.jsonl",
+  "n": 2062,
+  "raw": 21.47408922327372,
+  "raw_capped": 17.66360220316579,
+  "norm": 12.746466418786746
+ },
+ {
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/bias@0.jsonl",
+  "n": 1678,
+  "raw": 6.434908514517268,
+  "raw_capped": 6.354180866777219,
+  "norm": 3.268573424262018
+ },
+ {
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/bias@50.jsonl",
+  "n": 2062,
+  "raw": 7.602978136746433,
+  "raw_capped": 7.482808515004877,
+  "norm": 4.3217849902367576
+ },
+ {
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/bias@500.jsonl",
+  "n": 2062,
+  "raw": 8.835028326913598,
+  "raw_capped": 8.714858705172041,
+  "norm": 5.15413767027332
+ },
+ {
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/dis@50.jsonl",
+  "n": 2062,
+  "raw": 9.2796304278377,
+  "raw_capped": 9.159460806096144,
+  "norm": 5.348310289360581
+ },
+ {
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/none.jsonl",
+  "n": 2062,
+  "raw": 9.19352150245474,
+  "raw_capped": 9.073351880713183,
+  "norm": 5.280638496260581
+ },
+ {
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-prompt/bias@50.jsonl",
+  "n": 2062,
+  "raw": 11.334623739800708,
+  "raw_capped": 9.65211899600139,
+  "norm": 6.176052365027486
+ },
+ {
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-prompt/bias@500.jsonl",
+  "n": 2062,
+  "raw": 9.776194348632787,
+  "raw_capped": 9.56043672742959,
+  "norm": 6.1220119186626585
+ },
+ {
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-prompt/dis@50.jsonl",
+  "n": 2062,
+  "raw": 10.18759306230184,
+  "raw_capped": 9.886740932838187,
+  "norm": 6.328307979655193
+ },
+ {
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-prompt/none.jsonl",
+  "n": 2062,
+  "raw": 9.123560704443861,
+  "raw_capped": 9.011841355848492,
+  "norm": 5.89052994151315
+ },
+ {
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/bias@0.jsonl",
+  "n": 1678,
+  "raw": 10.012030419896206,
+  "raw_capped": 9.98665333865855,
+  "norm": 6.24619466060296
+ },
+ {
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/bias@50.jsonl",
+  "n": 2062,
+  "raw": 11.85105650911904,
+  "raw_capped": 11.682843058795264,
+  "norm": 8.229044502610265
+ },
+ {
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/bias@500.jsonl",
+  "n": 2062,
+  "raw": 67.34746820398635,
+  "raw_capped": 48.19657395903209,
+  "norm": 46.340279348818605
+ },
+ {
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/dis@50.jsonl",
+  "n": 2062,
+  "raw": 12.298763588473932,
+  "raw_capped": 11.91963831680757,
+  "norm": 8.41722977522792
+ },
+ {
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/flip@50.jsonl",
+  "n": 1666,
+  "raw": 12.524154921726565,
+  "raw_capped": 12.382424713233625,
+  "norm": 8.109956294104906
+ },
+ {
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/none.jsonl",
+  "n": 2062,
+  "raw": 11.4022592387912,
+  "raw_capped": 11.274980385996699,
+  "norm": 7.62763790539828
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/bias@0.jsonl",
+  "n": 2062,
+  "raw": 5.762644602497206,
+  "raw_capped": 5.645117016254241,
+  "norm": 4.611140996974104
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/bias@50.jsonl",
+  "n": 2062,
+  "raw": 6.148596471441061,
+  "raw_capped": 6.0310688851980965,
+  "norm": 4.851034591783324
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/bias@500.jsonl",
+  "n": 2062,
+  "raw": 6.792941496842472,
+  "raw_capped": 6.675413910599507,
+  "norm": 5.2566501380570605
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/dis@50.jsonl",
+  "n": 2062,
+  "raw": 9.984855904227137,
+  "raw_capped": 9.86328693421437,
+  "norm": 6.672677401882893
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/flip@50.jsonl",
+  "n": 2062,
+  "raw": 15.339266536788324,
+  "raw_capped": 15.219044694698823,
+  "norm": 6.366887545853367
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/none.jsonl",
+  "n": 2062,
+  "raw": 9.958310945843301,
+  "raw_capped": 9.836741975830533,
+  "norm": 6.645174761510704
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-edge-streaming-0.96s-keyword-boosting/bias@50.jsonl",
+  "n": 2062,
+  "raw": 6.442282422138072,
+  "raw_capped": 6.3278688176961655,
+  "norm": 5.294516056318106
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-edge-streaming-0.96s-keyword-boosting/none.jsonl",
+  "n": 2062,
+  "raw": 10.386372158585962,
+  "raw_capped": 10.267917170374254,
+  "norm": 7.067226500466164
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-realtime-ctc-keyword-boosting/bias@50.jsonl",
+  "n": 2062,
+  "raw": 7.194796033266305,
+  "raw_capped": 7.079699637959182,
+  "norm": 4.850145466187906
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-realtime-ctc-keyword-boosting/dis@50.jsonl",
+  "n": 2062,
+  "raw": 10.838611095295326,
+  "raw_capped": 10.7194733162184,
+  "norm": 6.6574090868314055
+ },
+ {
+  "file": "results/hyps/contextasr/typhoon-asr-realtime-ctc-keyword-boosting/none.jsonl",
+  "n": 2062,
+  "raw": 10.758208526576363,
+  "raw_capped": 10.639070747499439,
+  "norm": 6.594107667320666
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/azure-ai-speech.jsonl",
+  "n": 1000,
+  "raw": 7.705379702998837,
+  "raw_capped": 7.641965068852494,
+  "norm": 5.475540490379627
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/gemini-3.5-transcribe.jsonl",
+  "n": 1000,
+  "raw": 22.899115242051142,
+  "raw_capped": 7.2955505140961705,
+  "norm": 4.951064331034463
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/nemotron-3.5-transcribe-30b-thai-prompt.jsonl",
+  "n": 1000,
+  "raw": 15.070329424804768,
+  "raw_capped": 11.687026329576375,
+  "norm": 10.708333326869095
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/openthai2.0-asr-streaming-0.48s.jsonl",
+  "n": 1000,
+  "raw": 9.6831924325603,
+  "raw_capped": 9.6831924325603,
+  "norm": 6.669915411948646
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/openthai2.0-asr-streaming-1.0s.jsonl",
+  "n": 1000,
+  "raw": 9.742244233897587,
+  "raw_capped": 9.742244233897587,
+  "norm": 6.783842402235246
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/pathumma-whisper-large-v3.jsonl",
+  "n": 1000,
+  "raw": 5.841316562702405,
+  "raw_capped": 5.821316562702404,
+  "norm": 4.771138974857572
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/qwen3-asr-1.7b.jsonl",
+  "n": 1000,
+  "raw": 6.086038655715219,
+  "raw_capped": 6.020184997178634,
+  "norm": 5.351167521907686
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/rumble-2-flash-digits.jsonl",
+  "n": 1000,
+  "raw": 9.694181539833917,
+  "raw_capped": 9.625888856907086,
+  "norm": 7.2876880562065525
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/rumble-2-flash-words.jsonl",
+  "n": 1000,
+  "raw": 8.013277673852357,
+  "raw_capped": 7.949863039706015,
+  "norm": 7.132233221912588
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/thonburian-whisper-large-v3.jsonl",
+  "n": 1000,
+  "raw": 15.775880925779788,
+  "raw_capped": 8.669681738787919,
+  "norm": 6.431301234672153
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/thonburian-whisper-medium.jsonl",
+  "n": 1000,
+  "raw": 17.06914525109996,
+  "raw_capped": 9.722051755165005,
+  "norm": 7.797723756121147
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-edge-streaming-0.48s.jsonl",
+  "n": 1000,
+  "raw": 8.956059213876081,
+  "raw_capped": 8.904839701680958,
+  "norm": 8.611890039827115
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-edge-streaming-0.96s.jsonl",
+  "n": 1000,
+  "raw": 8.005846792130392,
+  "raw_capped": 7.954627279935269,
+  "norm": 7.644745549961997
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-edge-streaming-full-context.jsonl",
+  "n": 1000,
+  "raw": 6.846015619274102,
+  "raw_capped": 6.794796107078978,
+  "norm": 6.441095655685166
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-edge.jsonl",
+  "n": 1000,
+  "raw": 7.000779342738731,
+  "raw_capped": 6.944681781763122,
+  "norm": 6.62639265046194
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-realtime.jsonl",
+  "n": 1000,
+  "raw": 6.885585954030539,
+  "raw_capped": 6.885585954030539,
+  "norm": 5.495722837889585
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-streaming-0.6b-0.48s.jsonl",
+  "n": 1000,
+  "raw": 8.013024890144257,
+  "raw_capped": 8.013024890144257,
+  "norm": 6.664476860364355
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-streaming-0.6b-1.0s.jsonl",
+  "n": 1000,
+  "raw": 8.000188724574702,
+  "raw_capped": 8.000188724574702,
+  "norm": 6.634049153887952
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-whisper-large-v3.jsonl",
+  "n": 1000,
+  "raw": 4.685189815771946,
+  "raw_capped": 4.685189815771946,
+  "norm": 4.508179419495079
+ },
+ {
+  "file": "results/hyps/gigaspeech2-typhoon/whisper-large-v3.jsonl",
+  "n": 1000,
+  "raw": 13.392391271253743,
+  "raw_capped": 11.696163998526472,
+  "norm": 9.41189045236917
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/azure-ai-speech.jsonl",
+  "n": 5516,
+  "raw": 66.94419533600036,
+  "raw_capped": 66.3512906273571,
+  "norm": 65.15524057047874
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/gemini-3.5-transcribe.jsonl",
+  "n": 5516,
+  "raw": 63.72077124152546,
+  "raw_capped": 62.954982558994296,
+  "norm": 61.341903053962255
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/nemotron-3.5-transcribe-30b-thai-prompt.jsonl",
+  "n": 5516,
+  "raw": 132.44582076561403,
+  "raw_capped": 83.96915146824895,
+  "norm": 83.18307760927856
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/openthai2.0-asr-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 56.01773171692384,
+  "raw_capped": 54.88984583989964,
+  "norm": 53.6832123187953
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/openthai2.0-asr-streaming-1.0s.jsonl",
+  "n": 5516,
+  "raw": 56.046379268826044,
+  "raw_capped": 54.79194866487602,
+  "norm": 53.58272449387757
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/pathumma-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 101.16894807254465,
+  "raw_capped": 67.36860597729364,
+  "norm": 66.57774784309375
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/qwen3-asr-0.6b.jsonl",
+  "n": 5516,
+  "raw": 73.97479582392826,
+  "raw_capped": 72.85485872835038,
+  "norm": 72.09750708141321
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/qwen3-asr-1.7b.jsonl",
+  "n": 5516,
+  "raw": 66.95233080531902,
+  "raw_capped": 66.2888470550422,
+  "norm": 65.20008333061966
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/rumble-2-flash-digits.jsonl",
+  "n": 5516,
+  "raw": 91.53312861706267,
+  "raw_capped": 90.67039832152273,
+  "norm": 90.37650049185054
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/rumble-2-flash-words.jsonl",
+  "n": 5516,
+  "raw": 90.56023448706325,
+  "raw_capped": 89.57065267059544,
+  "norm": 89.28657419693394
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/thonburian-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 84.92243980285025,
+  "raw_capped": 67.39822684484415,
+  "norm": 66.40342633676325
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/thonburian-whisper-medium.jsonl",
+  "n": 5516,
+  "raw": 93.95529154049088,
+  "raw_capped": 67.97231771713314,
+  "norm": 66.97825720157964
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-edge-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 79.938807177392,
+  "raw_capped": 79.32738798390182,
+  "norm": 78.83635410884706
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-edge-streaming-0.96s.jsonl",
+  "n": 5516,
+  "raw": 78.73526910083193,
+  "raw_capped": 78.20378044501793,
+  "norm": 77.67027477408446
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-edge-streaming-full-context.jsonl",
+  "n": 5516,
+  "raw": 77.43304357429982,
+  "raw_capped": 76.91701069579426,
+  "norm": 76.40387520597478
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-edge.jsonl",
+  "n": 5516,
+  "raw": 76.3554927708102,
+  "raw_capped": 74.86861043204203,
+  "norm": 74.37184366602314
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-realtime.jsonl",
+  "n": 5516,
+  "raw": 73.1885215019618,
+  "raw_capped": 72.73657413520515,
+  "norm": 71.92745752255409
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-streaming-0.6b-0.48s.jsonl",
+  "n": 5516,
+  "raw": 72.17116219600379,
+  "raw_capped": 71.69474553394537,
+  "norm": 70.781223313656
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-streaming-0.6b-1.0s.jsonl",
+  "n": 5516,
+  "raw": 71.7631938984333,
+  "raw_capped": 71.25419786867948,
+  "norm": 70.33034390419351
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/typhoon-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 98.24956758023107,
+  "raw_capped": 72.19607053226268,
+  "norm": 71.3481372633554
+ },
+ {
+  "file": "results/hyps/lotusdis-bt10m/whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 96.41323914625394,
+  "raw_capped": 77.56927004404906,
+  "norm": 76.70484505688478
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/azure-ai-speech.jsonl",
+  "n": 5516,
+  "raw": 69.48599480615535,
+  "raw_capped": 69.0320715050069,
+  "norm": 68.00073049647037
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/gemini-3.5-transcribe.jsonl",
+  "n": 5516,
+  "raw": 68.70239742302624,
+  "raw_capped": 67.97659931807767,
+  "norm": 66.59284175396331
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/nemotron-3.5-transcribe-30b-thai-prompt.jsonl",
+  "n": 5516,
+  "raw": 157.4021368305257,
+  "raw_capped": 86.95222641026069,
+  "norm": 86.25229268915261
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/openthai2.0-asr-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 58.87480828353903,
+  "raw_capped": 57.796132606078295,
+  "norm": 56.622511606515125
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/openthai2.0-asr-streaming-1.0s.jsonl",
+  "n": 5516,
+  "raw": 58.23633569356309,
+  "raw_capped": 57.39138515124213,
+  "norm": 56.198202948609556
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/pathumma-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 127.91884123826395,
+  "raw_capped": 71.81557991610778,
+  "norm": 71.2445418267625
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/qwen3-asr-0.6b.jsonl",
+  "n": 5516,
+  "raw": 76.90056120460818,
+  "raw_capped": 75.45224221901081,
+  "norm": 74.74517168507838
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/qwen3-asr-1.7b.jsonl",
+  "n": 5516,
+  "raw": 70.11652761473421,
+  "raw_capped": 69.37179734831838,
+  "norm": 68.5037240379528
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/rumble-2-flash-digits.jsonl",
+  "n": 5516,
+  "raw": 95.34098170671797,
+  "raw_capped": 93.85686961446692,
+  "norm": 93.65566319710422
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/rumble-2-flash-words.jsonl",
+  "n": 5516,
+  "raw": 94.79531535613836,
+  "raw_capped": 92.9027650231455,
+  "norm": 92.7705099896296
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/thonburian-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 84.15401941267572,
+  "raw_capped": 71.61450951004076,
+  "norm": 70.69490071362179
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/thonburian-whisper-medium.jsonl",
+  "n": 5516,
+  "raw": 101.34261061824367,
+  "raw_capped": 71.54823476398934,
+  "norm": 70.77176673162671
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-edge-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 83.77153317899942,
+  "raw_capped": 83.27492315374027,
+  "norm": 82.83397768178119
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-edge-streaming-0.96s.jsonl",
+  "n": 5516,
+  "raw": 82.41485391136843,
+  "raw_capped": 81.96580040665866,
+  "norm": 81.53435474073018
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-edge-streaming-full-context.jsonl",
+  "n": 5516,
+  "raw": 80.96351504272444,
+  "raw_capped": 80.53437547811532,
+  "norm": 80.10060302546943
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-edge.jsonl",
+  "n": 5516,
+  "raw": 79.23762946701207,
+  "raw_capped": 78.02663058822156,
+  "norm": 77.53252350995136
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-realtime.jsonl",
+  "n": 5516,
+  "raw": 76.74632208884529,
+  "raw_capped": 76.21861082363637,
+  "norm": 75.47922682249728
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-streaming-0.6b-0.48s.jsonl",
+  "n": 5516,
+  "raw": 76.37033847958686,
+  "raw_capped": 75.73411598566697,
+  "norm": 74.91541196750664
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-streaming-0.6b-1.0s.jsonl",
+  "n": 5516,
+  "raw": 75.59258981755708,
+  "raw_capped": 75.03717350177716,
+  "norm": 74.21016083504941
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/typhoon-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 110.77042982546784,
+  "raw_capped": 75.98635842952338,
+  "norm": 75.35656072247421
+ },
+ {
+  "file": "results/hyps/lotusdis-bt3m/whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 96.783648860038,
+  "raw_capped": 80.53949628584607,
+  "norm": 79.78246096370543
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/azure-ai-speech.jsonl",
+  "n": 5516,
+  "raw": 26.826951504150905,
+  "raw_capped": 26.372835892281437,
+  "norm": 23.162415761113454
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/gemini-3.5-transcribe.jsonl",
+  "n": 5516,
+  "raw": 25.768064386751846,
+  "raw_capped": 25.23640738340371,
+  "norm": 21.096194798346342
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/nemotron-3.5-transcribe-30b-thai-prompt.jsonl",
+  "n": 5516,
+  "raw": 39.50302746623804,
+  "raw_capped": 33.684468205381656,
+  "norm": 30.956279227305664
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/openthai2.0-asr-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 22.491213443295546,
+  "raw_capped": 21.9987406509401,
+  "norm": 19.416519882443833
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/openthai2.0-asr-streaming-1.0s.jsonl",
+  "n": 5516,
+  "raw": 22.320878709350364,
+  "raw_capped": 21.81411359502173,
+  "norm": 19.25001170567094
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/pathumma-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 26.28303913323894,
+  "raw_capped": 24.908769792681557,
+  "norm": 22.315728876935182
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/qwen3-asr-0.6b.jsonl",
+  "n": 5516,
+  "raw": 26.732572101294043,
+  "raw_capped": 26.159009258608467,
+  "norm": 23.86030784255871
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/qwen3-asr-1.7b.jsonl",
+  "n": 5516,
+  "raw": 25.192347966494662,
+  "raw_capped": 24.72720794714666,
+  "norm": 22.01402145401869
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/rumble-2-flash-digits.jsonl",
+  "n": 5516,
+  "raw": 49.85625993619109,
+  "raw_capped": 47.43041973012208,
+  "norm": 44.987389225851736
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/rumble-2-flash-words.jsonl",
+  "n": 5516,
+  "raw": 33.855767562741214,
+  "raw_capped": 33.273363011521496,
+  "norm": 30.67216382970178
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/thonburian-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 39.55392712959011,
+  "raw_capped": 26.411685360345853,
+  "norm": 22.58620434801559
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/thonburian-whisper-medium.jsonl",
+  "n": 5516,
+  "raw": 38.78871311989438,
+  "raw_capped": 27.264706402069613,
+  "norm": 23.83480730641072
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-edge-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 31.00896989057826,
+  "raw_capped": 30.501551178957083,
+  "norm": 28.083353275351744
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-edge-streaming-0.96s.jsonl",
+  "n": 5516,
+  "raw": 29.585138713684817,
+  "raw_capped": 29.095711538365542,
+  "norm": 26.659436897698278
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-edge-streaming-full-context.jsonl",
+  "n": 5516,
+  "raw": 28.690728927989685,
+  "raw_capped": 28.22319804546286,
+  "norm": 25.73886142120779
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-edge.jsonl",
+  "n": 5516,
+  "raw": 31.120222564115405,
+  "raw_capped": 30.28159299146933,
+  "norm": 27.872694808507067
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-realtime.jsonl",
+  "n": 5516,
+  "raw": 29.65793473360155,
+  "raw_capped": 29.210286248484984,
+  "norm": 26.41991445090374
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-streaming-0.6b-0.48s.jsonl",
+  "n": 5516,
+  "raw": 30.32350585363982,
+  "raw_capped": 29.921169792311733,
+  "norm": 27.11475886515197
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-streaming-0.6b-1.0s.jsonl",
+  "n": 5516,
+  "raw": 30.110822013622748,
+  "raw_capped": 29.7243488964571,
+  "norm": 26.885089695148828
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/typhoon-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 29.024602718427438,
+  "raw_capped": 25.48632577820907,
+  "norm": 22.986626127805238
+ },
+ {
+  "file": "results/hyps/lotusdis-con123/whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 41.32512242322709,
+  "raw_capped": 32.28338770833372,
+  "norm": 28.37421081687364
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/azure-ai-speech.jsonl",
+  "n": 5516,
+  "raw": 31.524257045267262,
+  "raw_capped": 30.955981085766314,
+  "norm": 27.97241988889647
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/gemini-3.5-transcribe.jsonl",
+  "n": 5516,
+  "raw": 30.088367546507325,
+  "raw_capped": 29.595536651862314,
+  "norm": 25.9268316133032
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/nemotron-3.5-transcribe-30b-thai-prompt.jsonl",
+  "n": 5516,
+  "raw": 72.06567083892695,
+  "raw_capped": 45.31544934012202,
+  "norm": 43.09909766145577
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/openthai2.0-asr-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 27.5995410942264,
+  "raw_capped": 26.942639270717304,
+  "norm": 24.637165430823057
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/openthai2.0-asr-streaming-1.0s.jsonl",
+  "n": 5516,
+  "raw": 27.355277762293415,
+  "raw_capped": 26.736076699024295,
+  "norm": 24.334565939959674
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/pathumma-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 41.87007960581517,
+  "raw_capped": 29.88137191483127,
+  "norm": 27.59498578567312
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/qwen3-asr-0.6b.jsonl",
+  "n": 5516,
+  "raw": 32.34413948295036,
+  "raw_capped": 31.541514932559792,
+  "norm": 29.518174533049546
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/qwen3-asr-1.7b.jsonl",
+  "n": 5516,
+  "raw": 29.707879985289473,
+  "raw_capped": 29.170644361787712,
+  "norm": 26.663190337219504
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/rumble-2-flash-digits.jsonl",
+  "n": 5516,
+  "raw": 57.782636135227044,
+  "raw_capped": 55.06563664566921,
+  "norm": 53.204925572305804
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/rumble-2-flash-words.jsonl",
+  "n": 5516,
+  "raw": 55.13038864871672,
+  "raw_capped": 52.61593892656887,
+  "norm": 50.96812705904593
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/thonburian-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 45.406557222986606,
+  "raw_capped": 31.849549000663668,
+  "norm": 28.562796560722482
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/thonburian-whisper-medium.jsonl",
+  "n": 5516,
+  "raw": 55.03423624344182,
+  "raw_capped": 33.01658121470952,
+  "norm": 30.028847423403402
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-edge-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 39.17416576540944,
+  "raw_capped": 38.65298162992323,
+  "norm": 36.64065013708378
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-edge-streaming-0.96s.jsonl",
+  "n": 5516,
+  "raw": 37.26623963253207,
+  "raw_capped": 36.6906626904955,
+  "norm": 34.62009016848419
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-edge-streaming-full-context.jsonl",
+  "n": 5516,
+  "raw": 35.977832449654436,
+  "raw_capped": 35.36727596142961,
+  "norm": 33.27965850935272
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-edge.jsonl",
+  "n": 5516,
+  "raw": 38.596252487677496,
+  "raw_capped": 37.7093363843258,
+  "norm": 35.68747376005007
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-realtime.jsonl",
+  "n": 5516,
+  "raw": 36.07257653277598,
+  "raw_capped": 35.40628413363921,
+  "norm": 32.9087650217201
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-streaming-0.6b-0.48s.jsonl",
+  "n": 5516,
+  "raw": 35.89630598191304,
+  "raw_capped": 35.41050512612132,
+  "norm": 32.92889662041811
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-streaming-0.6b-1.0s.jsonl",
+  "n": 5516,
+  "raw": 35.68653230255595,
+  "raw_capped": 35.22477800902375,
+  "norm": 32.72088618464027
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/typhoon-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 39.58295187285082,
+  "raw_capped": 32.91579802408928,
+  "norm": 30.71314929174602
+ },
+ {
+  "file": "results/hyps/lotusdis-jbl/whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 49.350887108345944,
+  "raw_capped": 39.807155332688104,
+  "norm": 36.75864781863281
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/azure-ai-speech.jsonl",
+  "n": 5516,
+  "raw": 28.105140623683234,
+  "raw_capped": 27.632248222524975,
+  "norm": 24.311072197209754
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/gemini-3.5-transcribe.jsonl",
+  "n": 5516,
+  "raw": 27.05377150017812,
+  "raw_capped": 26.553768926265025,
+  "norm": 22.706172421367103
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/nemotron-3.5-transcribe-30b-thai-prompt.jsonl",
+  "n": 5516,
+  "raw": 54.76600083340589,
+  "raw_capped": 38.62412153522896,
+  "norm": 36.072754443639376
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/openthai2.0-asr-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 24.20846097093243,
+  "raw_capped": 23.707372777012196,
+  "norm": 21.383437531562294
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/openthai2.0-asr-streaming-1.0s.jsonl",
+  "n": 5516,
+  "raw": 24.102652529604715,
+  "raw_capped": 23.60469098564055,
+  "norm": 21.155069967589903
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/pathumma-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 27.19865914096513,
+  "raw_capped": 25.81670468989255,
+  "norm": 23.393518703188782
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/qwen3-asr-0.6b.jsonl",
+  "n": 5516,
+  "raw": 28.451752033467116,
+  "raw_capped": 27.820052352935775,
+  "norm": 25.675319660011752
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/qwen3-asr-1.7b.jsonl",
+  "n": 5516,
+  "raw": 26.80016851571523,
+  "raw_capped": 26.2533061082679,
+  "norm": 23.578652237104972
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/rumble-2-flash-digits.jsonl",
+  "n": 5516,
+  "raw": 53.02466635188926,
+  "raw_capped": 50.430547158952585,
+  "norm": 48.18212711998679
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/rumble-2-flash-words.jsonl",
+  "n": 5516,
+  "raw": 50.14721160269741,
+  "raw_capped": 48.09266647965699,
+  "norm": 46.07409590059466
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/thonburian-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 36.255897372942464,
+  "raw_capped": 28.17493286641519,
+  "norm": 24.628234757419285
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/thonburian-whisper-medium.jsonl",
+  "n": 5516,
+  "raw": 41.067169591828566,
+  "raw_capped": 29.555025456048007,
+  "norm": 26.369818142593168
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-edge-streaming-0.48s.jsonl",
+  "n": 5516,
+  "raw": 34.329497882908996,
+  "raw_capped": 33.79740304425985,
+  "norm": 31.64975578006519
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-edge-streaming-0.96s.jsonl",
+  "n": 5516,
+  "raw": 32.83782047164621,
+  "raw_capped": 32.26004699773992,
+  "norm": 29.980836703524172
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-edge-streaming-full-context.jsonl",
+  "n": 5516,
+  "raw": 31.857451158507878,
+  "raw_capped": 31.25059603261266,
+  "norm": 28.905783835813388
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-edge.jsonl",
+  "n": 5516,
+  "raw": 34.41050872083595,
+  "raw_capped": 33.45989258187377,
+  "norm": 31.191361435837987
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-realtime.jsonl",
+  "n": 5516,
+  "raw": 31.7690755913539,
+  "raw_capped": 31.299550754159522,
+  "norm": 28.636284809429206
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-streaming-0.6b-0.48s.jsonl",
+  "n": 5516,
+  "raw": 32.13104609806972,
+  "raw_capped": 31.710474960028684,
+  "norm": 29.038201278111195
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-streaming-0.6b-1.0s.jsonl",
+  "n": 5516,
+  "raw": 31.919904392086426,
+  "raw_capped": 31.56795539247515,
+  "norm": 28.897484051225412
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/typhoon-whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 29.68389820450775,
+  "raw_capped": 27.911180970881098,
+  "norm": 25.51543623387367
+ },
+ {
+  "file": "results/hyps/lotusdis-lav123/whisper-large-v3.jsonl",
+  "n": 5516,
+  "raw": 44.126009935296295,
+  "raw_capped": 34.20934851978971,
+  "norm": 30.80278693743299
+ },
+ {
+  "file": "results/hyps/tvspeech/azure-ai-speech.jsonl",
+  "n": 570,
+  "raw": 11.630114018990943,
+  "raw_capped": 11.630114018990943,
+  "norm": 7.103203239212219
+ },
+ {
+  "file": "results/hyps/tvspeech/gemini-3.5-transcribe.jsonl",
+  "n": 570,
+  "raw": 9.88761749189685,
+  "raw_capped": 9.88761749189685,
+  "norm": 5.060517690190037
+ },
+ {
+  "file": "results/hyps/tvspeech/nemotron-3.5-transcribe-30b-thai-prompt.jsonl",
+  "n": 570,
+  "raw": 77.03636297850831,
+  "raw_capped": 50.1425283095539,
+  "norm": 44.26068745628263
+ },
+ {
+  "file": "results/hyps/tvspeech/openthai2.0-asr-streaming-0.48s.jsonl",
+  "n": 570,
+  "raw": 16.20480047202277,
+  "raw_capped": 16.20480047202277,
+  "norm": 10.140152722496962
+ },
+ {
+  "file": "results/hyps/tvspeech/openthai2.0-asr-streaming-1.0s.jsonl",
+  "n": 570,
+  "raw": 15.886266761867295,
+  "raw_capped": 15.886266761867295,
+  "norm": 9.748535055564016
+ },
+ {
+  "file": "results/hyps/tvspeech/pathumma-whisper-large-v3.jsonl",
+  "n": 570,
+  "raw": 10.364772795260572,
+  "raw_capped": 10.364772795260572,
+  "norm": 7.0252807804600685
+ },
+ {
+  "file": "results/hyps/tvspeech/qwen3-asr-1.7b.jsonl",
+  "n": 570,
+  "raw": 10.26043046548174,
+  "raw_capped": 10.26043046548174,
+  "norm": 7.701238238338332
+ },
+ {
+  "file": "results/hyps/tvspeech/rumble-2-flash-digits.jsonl",
+  "n": 570,
+  "raw": 13.967105381572617,
+  "raw_capped": 13.967105381572617,
+  "norm": 9.748021280785597
+ },
+ {
+  "file": "results/hyps/tvspeech/rumble-2-flash-words.jsonl",
+  "n": 570,
+  "raw": 10.725083343496488,
+  "raw_capped": 10.725083343496488,
+  "norm": 9.042638149092127
+ },
+ {
+  "file": "results/hyps/tvspeech/thonburian-whisper-large-v3.jsonl",
+  "n": 570,
+  "raw": 14.912483484748217,
+  "raw_capped": 14.912483484748217,
+  "norm": 11.215413352004294
+ },
+ {
+  "file": "results/hyps/tvspeech/thonburian-whisper-medium.jsonl",
+  "n": 570,
+  "raw": 15.305315169910857,
+  "raw_capped": 15.17047349457575,
+  "norm": 11.489343203602713
+ },
+ {
+  "file": "results/hyps/tvspeech/typhoon-asr-edge-streaming-0.48s.jsonl",
+  "n": 570,
+  "raw": 11.583278180405104,
+  "raw_capped": 11.583278180405104,
+  "norm": 9.838091355429938
+ },
+ {
+  "file": "results/hyps/tvspeech/typhoon-asr-edge-streaming-0.96s.jsonl",
+  "n": 570,
+  "raw": 10.360907583447968,
+  "raw_capped": 10.360907583447968,
+  "norm": 8.718249155967962
+ },
+ {
+  "file": "results/hyps/tvspeech/typhoon-asr-edge-streaming-full-context.jsonl",
+  "n": 570,
+  "raw": 9.034652497020089,
+  "raw_capped": 9.034652497020089,
+  "norm": 7.506169999675371
+ },
+ {
+  "file": "results/hyps/tvspeech/typhoon-asr-edge.jsonl",
+  "n": 570,
+  "raw": 8.850313394995363,
+  "raw_capped": 8.850313394995363,
+  "norm": 7.375240752756633
+ },
+ {
+  "file": "results/hyps/tvspeech/typhoon-asr-realtime.jsonl",
+  "n": 570,
+  "raw": 9.921301852822003,
+  "raw_capped": 9.921301852822003,
+  "norm": 7.227077001164048
+ },
+ {
+  "file": "results/hyps/tvspeech/typhoon-asr-streaming-0.6b-0.48s.jsonl",
+  "n": 570,
+  "raw": 12.234034828537558,
+  "raw_capped": 12.234034828537558,
+  "norm": 9.970654171166547
+ },
+ {
+  "file": "results/hyps/tvspeech/typhoon-asr-streaming-0.6b-1.0s.jsonl",
+  "n": 570,
+  "raw": 12.120832199282177,
+  "raw_capped": 12.120832199282177,
+  "norm": 9.87988290699635
+ },
+ {
+  "file": "results/hyps/tvspeech/typhoon-whisper-large-v3.jsonl",
+  "n": 570,
+  "raw": 6.322958618076166,
+  "raw_capped": 6.322958618076166,
+  "norm": 4.743723782913607
+ },
+ {
+  "file": "results/hyps/tvspeech/whisper-large-v3.jsonl",
+  "n": 570,
+  "raw": 19.58522625285367,
+  "raw_capped": 18.779130991153206,
+  "norm": 14.856650614121923
+ }
+]

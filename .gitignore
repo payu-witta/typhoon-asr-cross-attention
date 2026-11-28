@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+boosting/cache_*/
+boosting/models/
+*.nemo
+*.pt
+.env
+*.metrics.json

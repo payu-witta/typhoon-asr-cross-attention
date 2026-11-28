@@ -1,0 +1,1329 @@
+[
+ {
+  "system": "gemini-3.5-transcribe",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "5cca53aa512c354b",
+  "file": "results/hyps/gigaspeech2-typhoon/gemini-3.5-transcribe.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "cb6822cf57d8b56e",
+  "file": "results/hyps/tvspeech/gemini-3.5-transcribe.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "99c8a0b6e561d0e0",
+  "file": "results/hyps/lotusdis-lav123/gemini-3.5-transcribe.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "718092c7222deee1",
+  "file": "results/hyps/lotusdis-con123/gemini-3.5-transcribe.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "ef0f149b9a2a84d0",
+  "file": "results/hyps/lotusdis-jbl/gemini-3.5-transcribe.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "94039d5dc32bd510",
+  "file": "results/hyps/lotusdis-bt3m/gemini-3.5-transcribe.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "89c3303cf384e971",
+  "file": "results/hyps/lotusdis-bt10m/gemini-3.5-transcribe.jsonl"
+ },
+ {
+  "system": "azure-ai-speech",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "3ad3d54d57df9f02",
+  "file": "results/hyps/gigaspeech2-typhoon/azure-ai-speech.jsonl"
+ },
+ {
+  "system": "azure-ai-speech",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "f91e1b477d295c99",
+  "file": "results/hyps/tvspeech/azure-ai-speech.jsonl"
+ },
+ {
+  "system": "azure-ai-speech",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "79c7bb1055653d58",
+  "file": "results/hyps/lotusdis-lav123/azure-ai-speech.jsonl"
+ },
+ {
+  "system": "azure-ai-speech",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "26a92fcde8e1ca5c",
+  "file": "results/hyps/lotusdis-con123/azure-ai-speech.jsonl"
+ },
+ {
+  "system": "azure-ai-speech",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "701c488b58bdc349",
+  "file": "results/hyps/lotusdis-jbl/azure-ai-speech.jsonl"
+ },
+ {
+  "system": "azure-ai-speech",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "475053d0caa798a7",
+  "file": "results/hyps/lotusdis-bt3m/azure-ai-speech.jsonl"
+ },
+ {
+  "system": "azure-ai-speech",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "27f5d06cc8a43e12",
+  "file": "results/hyps/lotusdis-bt10m/azure-ai-speech.jsonl"
+ },
+ {
+  "system": "typhoon-whisper-large-v3",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "94c2589d4ffacb41",
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "typhoon-whisper-large-v3",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "d613108c196f6d70",
+  "file": "results/hyps/tvspeech/typhoon-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "typhoon-whisper-large-v3",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "c0a08dbd4a7bbe82",
+  "file": "results/hyps/lotusdis-lav123/typhoon-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "typhoon-whisper-large-v3",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "30a968e40678ae3d",
+  "file": "results/hyps/lotusdis-con123/typhoon-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "typhoon-whisper-large-v3",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "1394f51f506d014e",
+  "file": "results/hyps/lotusdis-jbl/typhoon-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "typhoon-whisper-large-v3",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "878c3a653ea01135",
+  "file": "results/hyps/lotusdis-bt3m/typhoon-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "typhoon-whisper-large-v3",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "22cb88da88569ddd",
+  "file": "results/hyps/lotusdis-bt10m/typhoon-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "pathumma-whisper-large-v3",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "3b94ef4eb021e8d9",
+  "file": "results/hyps/gigaspeech2-typhoon/pathumma-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "pathumma-whisper-large-v3",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "2fed334f0a153829",
+  "file": "results/hyps/tvspeech/pathumma-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "pathumma-whisper-large-v3",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "5a4bdae9ba02d7a0",
+  "file": "results/hyps/lotusdis-lav123/pathumma-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "pathumma-whisper-large-v3",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "1e9be6680f7fe00b",
+  "file": "results/hyps/lotusdis-con123/pathumma-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "pathumma-whisper-large-v3",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "f13a6d52f1589046",
+  "file": "results/hyps/lotusdis-jbl/pathumma-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "pathumma-whisper-large-v3",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "e90b17489d3cdd03",
+  "file": "results/hyps/lotusdis-bt3m/pathumma-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "pathumma-whisper-large-v3",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "8b02792c9e4aa740",
+  "file": "results/hyps/lotusdis-bt10m/pathumma-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-large-v3",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "99ea06cb67523269",
+  "file": "results/hyps/gigaspeech2-typhoon/thonburian-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-large-v3",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "00894bc53ab88d17",
+  "file": "results/hyps/tvspeech/thonburian-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-large-v3",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "230c798731094153",
+  "file": "results/hyps/lotusdis-lav123/thonburian-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-large-v3",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "bd6070814e4c5998",
+  "file": "results/hyps/lotusdis-con123/thonburian-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-large-v3",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "cf55b20bd2695ac8",
+  "file": "results/hyps/lotusdis-jbl/thonburian-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-large-v3",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "7e1809616d06d0d6",
+  "file": "results/hyps/lotusdis-bt3m/thonburian-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-large-v3",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "4de6b261396b4d1a",
+  "file": "results/hyps/lotusdis-bt10m/thonburian-whisper-large-v3.jsonl"
+ },
+ {
+  "system": "whisper-large-v3",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "5b92198469bb99d5",
+  "file": "results/hyps/gigaspeech2-typhoon/whisper-large-v3.jsonl"
+ },
+ {
+  "system": "whisper-large-v3",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "c004807ae4216452",
+  "file": "results/hyps/tvspeech/whisper-large-v3.jsonl"
+ },
+ {
+  "system": "whisper-large-v3",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "cad5d41f7fbf5f32",
+  "file": "results/hyps/lotusdis-lav123/whisper-large-v3.jsonl"
+ },
+ {
+  "system": "whisper-large-v3",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "a14ce9859263220e",
+  "file": "results/hyps/lotusdis-con123/whisper-large-v3.jsonl"
+ },
+ {
+  "system": "whisper-large-v3",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "b959b5b7054419f1",
+  "file": "results/hyps/lotusdis-jbl/whisper-large-v3.jsonl"
+ },
+ {
+  "system": "whisper-large-v3",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "c8052f1d7597ecf3",
+  "file": "results/hyps/lotusdis-bt3m/whisper-large-v3.jsonl"
+ },
+ {
+  "system": "whisper-large-v3",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "346788c39e10f9b7",
+  "file": "results/hyps/lotusdis-bt10m/whisper-large-v3.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-medium",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "731dbdb316b8d727",
+  "file": "results/hyps/gigaspeech2-typhoon/thonburian-whisper-medium.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-medium",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "661e9487f3f7f121",
+  "file": "results/hyps/tvspeech/thonburian-whisper-medium.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-medium",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "c12a1c8740386b60",
+  "file": "results/hyps/lotusdis-lav123/thonburian-whisper-medium.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-medium",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "d728c03805b8f442",
+  "file": "results/hyps/lotusdis-con123/thonburian-whisper-medium.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-medium",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "1474646663bcd99f",
+  "file": "results/hyps/lotusdis-jbl/thonburian-whisper-medium.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-medium",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "e0e28f91c087652a",
+  "file": "results/hyps/lotusdis-bt3m/thonburian-whisper-medium.jsonl"
+ },
+ {
+  "system": "thonburian-whisper-medium",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "1ae0b4039fc4f89f",
+  "file": "results/hyps/lotusdis-bt10m/thonburian-whisper-medium.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "25fa421275e151b0",
+  "file": "results/hyps/gigaspeech2-typhoon/qwen3-asr-1.7b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "fd7bbb82ae465658",
+  "file": "results/hyps/tvspeech/qwen3-asr-1.7b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "fcd702b270214b1f",
+  "file": "results/hyps/lotusdis-lav123/qwen3-asr-1.7b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "27208705dd1f8e28",
+  "file": "results/hyps/lotusdis-con123/qwen3-asr-1.7b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "7b1e8fe097147873",
+  "file": "results/hyps/lotusdis-jbl/qwen3-asr-1.7b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "01e7bd4e885dee30",
+  "file": "results/hyps/lotusdis-bt3m/qwen3-asr-1.7b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "01d2b8e1a6cd9436",
+  "file": "results/hyps/lotusdis-bt10m/qwen3-asr-1.7b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-0.6b",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "bbfde8ad2df5f7dc",
+  "file": "results/hyps/lotusdis-lav123/qwen3-asr-0.6b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-0.6b",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "18d515dfbd15d5f6",
+  "file": "results/hyps/lotusdis-con123/qwen3-asr-0.6b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-0.6b",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "9e75912f98f5ff54",
+  "file": "results/hyps/lotusdis-jbl/qwen3-asr-0.6b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-0.6b",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "47bbc390b046787f",
+  "file": "results/hyps/lotusdis-bt3m/qwen3-asr-0.6b.jsonl"
+ },
+ {
+  "system": "qwen3-asr-0.6b",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "a35408a75f984e6f",
+  "file": "results/hyps/lotusdis-bt10m/qwen3-asr-0.6b.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-thai-prompt",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "95c2375975d88095",
+  "file": "results/hyps/gigaspeech2-typhoon/nemotron-3.5-transcribe-30b-thai-prompt.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-thai-prompt",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "ccfcf449d523b38f",
+  "file": "results/hyps/tvspeech/nemotron-3.5-transcribe-30b-thai-prompt.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-thai-prompt",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "10102cc9ef82e9f3",
+  "file": "results/hyps/lotusdis-lav123/nemotron-3.5-transcribe-30b-thai-prompt.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-thai-prompt",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "aa51109a354fb3ea",
+  "file": "results/hyps/lotusdis-con123/nemotron-3.5-transcribe-30b-thai-prompt.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-thai-prompt",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "4a691da0ee223923",
+  "file": "results/hyps/lotusdis-jbl/nemotron-3.5-transcribe-30b-thai-prompt.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-thai-prompt",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "4ebea750e982bc8e",
+  "file": "results/hyps/lotusdis-bt3m/nemotron-3.5-transcribe-30b-thai-prompt.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-thai-prompt",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "9543153efb1e245b",
+  "file": "results/hyps/lotusdis-bt10m/nemotron-3.5-transcribe-30b-thai-prompt.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-words",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "b5e58459c65ea69d",
+  "file": "results/hyps/gigaspeech2-typhoon/rumble-2-flash-words.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-words",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "47379f33a446bd24",
+  "file": "results/hyps/tvspeech/rumble-2-flash-words.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-words",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "7439da514711b3b8",
+  "file": "results/hyps/lotusdis-lav123/rumble-2-flash-words.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-words",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "606b7247bfe8c074",
+  "file": "results/hyps/lotusdis-con123/rumble-2-flash-words.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-words",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "9faf13bc25b402f6",
+  "file": "results/hyps/lotusdis-jbl/rumble-2-flash-words.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-words",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "ef6f88d17bbee514",
+  "file": "results/hyps/lotusdis-bt3m/rumble-2-flash-words.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-words",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "598e1be64ea908ce",
+  "file": "results/hyps/lotusdis-bt10m/rumble-2-flash-words.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-digits",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "28b68908dc5b6bf5",
+  "file": "results/hyps/gigaspeech2-typhoon/rumble-2-flash-digits.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-digits",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "3ef33d8c78969d1a",
+  "file": "results/hyps/tvspeech/rumble-2-flash-digits.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-digits",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "da99ddedd12abc7a",
+  "file": "results/hyps/lotusdis-lav123/rumble-2-flash-digits.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-digits",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "4e67770c9d61d7b6",
+  "file": "results/hyps/lotusdis-con123/rumble-2-flash-digits.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-digits",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "8205b05f4b3a0689",
+  "file": "results/hyps/lotusdis-jbl/rumble-2-flash-digits.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-digits",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "04dc72ab1c8abddb",
+  "file": "results/hyps/lotusdis-bt3m/rumble-2-flash-digits.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-digits",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "d4700dc0d91654e3",
+  "file": "results/hyps/lotusdis-bt10m/rumble-2-flash-digits.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "dfae47cdb40bb2bb",
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-realtime.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "3cc995904a5b9ccf",
+  "file": "results/hyps/tvspeech/typhoon-asr-realtime.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "a6a1330a259cce52",
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-realtime.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "b79d7262ff696407",
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-realtime.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "10e5bb4cf16ca38b",
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-realtime.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "e56a5eac6e097cb3",
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-realtime.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "25710457471dfa69",
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-realtime.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "1e26499fb565d2d8",
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-edge.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "e63a8fcf7195fc5d",
+  "file": "results/hyps/tvspeech/typhoon-asr-edge.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "74c97cc81a7e4baf",
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-edge.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "af11d19cf747a79b",
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-edge.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "2919396c4cbb4dcf",
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-edge.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "ec2b1ea4b848efc0",
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-edge.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "942b723645636467",
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-edge.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.48s",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "629d10f745ecc1e5",
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-edge-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.48s",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "19137c690196bd2c",
+  "file": "results/hyps/tvspeech/typhoon-asr-edge-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.48s",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "06cb7286df4af457",
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-edge-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.48s",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "96798a71fa756258",
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-edge-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.48s",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "ca94910cf3ded0d4",
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-edge-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.48s",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "04b629ae43f33187",
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-edge-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.48s",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "35c698864a2c931e",
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-edge-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.96s",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "8ab204cdea3cb2ab",
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-edge-streaming-0.96s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.96s",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "78e1257b1a10ae24",
+  "file": "results/hyps/tvspeech/typhoon-asr-edge-streaming-0.96s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.96s",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "324b789e01adeb29",
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-edge-streaming-0.96s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.96s",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "ca900ff32fc145c3",
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-edge-streaming-0.96s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.96s",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "a8eeceb4d506587b",
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-edge-streaming-0.96s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.96s",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "cef15c000a084520",
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-edge-streaming-0.96s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.96s",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "f46e0a1b48b6cd21",
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-edge-streaming-0.96s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-full-context",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "3c5060beb4281a59",
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-edge-streaming-full-context.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-full-context",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "2fe7b045a57c679e",
+  "file": "results/hyps/tvspeech/typhoon-asr-edge-streaming-full-context.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-full-context",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "d04121033a5c7245",
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-edge-streaming-full-context.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-full-context",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "a6f34a4fc2e8ed3f",
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-edge-streaming-full-context.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-full-context",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "da8e4704525e0486",
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-edge-streaming-full-context.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-full-context",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "2fb63860a1575eef",
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-edge-streaming-full-context.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-full-context",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "448bb889c0e9959b",
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-edge-streaming-full-context.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-0.48s",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "4ef78cfd8ab3a402",
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-streaming-0.6b-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-0.48s",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "ef6d06bb4cc12d8c",
+  "file": "results/hyps/tvspeech/typhoon-asr-streaming-0.6b-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-0.48s",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "2bbdbae3c1b0aa03",
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-streaming-0.6b-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-0.48s",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "10d223bdaa773f53",
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-streaming-0.6b-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-0.48s",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "0d300b29860e870d",
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-streaming-0.6b-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-0.48s",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "6360184ce1cf4018",
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-streaming-0.6b-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-0.48s",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "93d51ff5fb38dca6",
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-streaming-0.6b-0.48s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-1.0s",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "53b6cde41ca801a3",
+  "file": "results/hyps/gigaspeech2-typhoon/typhoon-asr-streaming-0.6b-1.0s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-1.0s",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "a3b5b2bb13f20ac1",
+  "file": "results/hyps/tvspeech/typhoon-asr-streaming-0.6b-1.0s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-1.0s",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "f303724b890e5be5",
+  "file": "results/hyps/lotusdis-lav123/typhoon-asr-streaming-0.6b-1.0s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-1.0s",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "f995598ec46e6412",
+  "file": "results/hyps/lotusdis-con123/typhoon-asr-streaming-0.6b-1.0s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-1.0s",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "5409c59be298fc6d",
+  "file": "results/hyps/lotusdis-jbl/typhoon-asr-streaming-0.6b-1.0s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-1.0s",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "7b56eaa1d69a2d09",
+  "file": "results/hyps/lotusdis-bt3m/typhoon-asr-streaming-0.6b-1.0s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-streaming-0.6b-1.0s",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "2ab05ba4ef342d1a",
+  "file": "results/hyps/lotusdis-bt10m/typhoon-asr-streaming-0.6b-1.0s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-0.48s",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "7380705d77e96d1a",
+  "file": "results/hyps/gigaspeech2-typhoon/openthai2.0-asr-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-0.48s",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "3d7845ff9f86176c",
+  "file": "results/hyps/tvspeech/openthai2.0-asr-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-0.48s",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "80ed99e92c54eff2",
+  "file": "results/hyps/lotusdis-lav123/openthai2.0-asr-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-0.48s",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "fc94aba6059458ec",
+  "file": "results/hyps/lotusdis-con123/openthai2.0-asr-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-0.48s",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "979a9fe0345820af",
+  "file": "results/hyps/lotusdis-jbl/openthai2.0-asr-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-0.48s",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "c349fa8005cc312f",
+  "file": "results/hyps/lotusdis-bt3m/openthai2.0-asr-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-0.48s",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "1fae474482763b89",
+  "file": "results/hyps/lotusdis-bt10m/openthai2.0-asr-streaming-0.48s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-1.0s",
+  "benchmark": "gigaspeech2-typhoon",
+  "n": 1000,
+  "sha256": "dea0a7ec2e6c47c3",
+  "file": "results/hyps/gigaspeech2-typhoon/openthai2.0-asr-streaming-1.0s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-1.0s",
+  "benchmark": "tvspeech",
+  "n": 570,
+  "sha256": "1e42036f19313a9f",
+  "file": "results/hyps/tvspeech/openthai2.0-asr-streaming-1.0s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-1.0s",
+  "benchmark": "lotusdis-lav123",
+  "n": 5516,
+  "sha256": "732fba571dd56e64",
+  "file": "results/hyps/lotusdis-lav123/openthai2.0-asr-streaming-1.0s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-1.0s",
+  "benchmark": "lotusdis-con123",
+  "n": 5516,
+  "sha256": "3ae007893bce60c3",
+  "file": "results/hyps/lotusdis-con123/openthai2.0-asr-streaming-1.0s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-1.0s",
+  "benchmark": "lotusdis-jbl",
+  "n": 5516,
+  "sha256": "b22d88c62e3ad6dd",
+  "file": "results/hyps/lotusdis-jbl/openthai2.0-asr-streaming-1.0s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-1.0s",
+  "benchmark": "lotusdis-bt3m",
+  "n": 5516,
+  "sha256": "2cefc7bf3add2717",
+  "file": "results/hyps/lotusdis-bt3m/openthai2.0-asr-streaming-1.0s.jsonl"
+ },
+ {
+  "system": "openthai2.0-asr-streaming-1.0s",
+  "benchmark": "lotusdis-bt10m",
+  "n": 5516,
+  "sha256": "eec54b0d6bbf5d79",
+  "file": "results/hyps/lotusdis-bt10m/openthai2.0-asr-streaming-1.0s.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "none",
+  "n": 2062,
+  "sha256": "aadceb46e89f7e9f",
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/none.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "bias@0",
+  "n": 2062,
+  "sha256": "e8a959ea932686ab",
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/bias@0.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "bias@50",
+  "n": 2062,
+  "sha256": "9d25b9e4170ee0c9",
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/bias@50.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "dis@50",
+  "n": 2062,
+  "sha256": "eb6861c64a08ac4c",
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/dis@50.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "bias@500",
+  "n": 2062,
+  "sha256": "6ec2bd51f37d8acf",
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/bias@500.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "flip@50",
+  "n": 2062,
+  "sha256": "bb9a1fa5e4b46d0a",
+  "file": "results/hyps/contextasr/typhoon-asr-edge-keyword-boosting/flip@50.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.96s-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "none",
+  "n": 2062,
+  "sha256": "0ee8663d71f201bf",
+  "file": "results/hyps/contextasr/typhoon-asr-edge-streaming-0.96s-keyword-boosting/none.jsonl"
+ },
+ {
+  "system": "typhoon-asr-edge-streaming-0.96s-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "bias@50",
+  "n": 2062,
+  "sha256": "199fe2e3faace3ca",
+  "file": "results/hyps/contextasr/typhoon-asr-edge-streaming-0.96s-keyword-boosting/bias@50.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime-ctc-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "none",
+  "n": 2062,
+  "sha256": "8412a3dd78d845bc",
+  "file": "results/hyps/contextasr/typhoon-asr-realtime-ctc-keyword-boosting/none.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime-ctc-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "bias@50",
+  "n": 2062,
+  "sha256": "3aa4b7043a462115",
+  "file": "results/hyps/contextasr/typhoon-asr-realtime-ctc-keyword-boosting/bias@50.jsonl"
+ },
+ {
+  "system": "typhoon-asr-realtime-ctc-keyword-boosting",
+  "benchmark": "contextasr",
+  "condition": "dis@50",
+  "n": 2062,
+  "sha256": "b8763421c2ee1f30",
+  "file": "results/hyps/contextasr/typhoon-asr-realtime-ctc-keyword-boosting/dis@50.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-prompt",
+  "benchmark": "contextasr",
+  "condition": "none",
+  "n": 2062,
+  "sha256": "d009bbf40885fa23",
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/none.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@0",
+  "n": 1678,
+  "sha256": "40143f661ed1cc9f",
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/bias@0.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@50",
+  "n": 2062,
+  "sha256": "831fa3f6518bab2d",
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/bias@50.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@500",
+  "n": 2062,
+  "sha256": "c16a670ed32ba673",
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/bias@500.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-prompt",
+  "benchmark": "contextasr",
+  "condition": "dis@50",
+  "n": 2062,
+  "sha256": "ba41b3b0e0beb43b",
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/dis@50.jsonl"
+ },
+ {
+  "system": "rumble-2-flash-prompt",
+  "benchmark": "contextasr",
+  "condition": "flip@50",
+  "n": 1666,
+  "sha256": "ec38c43b5cdfd8f4",
+  "file": "results/hyps/contextasr/rumble-2-flash-prompt/flip@50.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b-prompt",
+  "benchmark": "contextasr",
+  "condition": "none",
+  "n": 2062,
+  "sha256": "2d60c541b14fde82",
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-prompt/none.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@50",
+  "n": 2062,
+  "sha256": "576dab37823d71dc",
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-prompt/bias@50.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@500",
+  "n": 2062,
+  "sha256": "26337781757dde8c",
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-prompt/bias@500.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b-prompt",
+  "benchmark": "contextasr",
+  "condition": "dis@50",
+  "n": 2062,
+  "sha256": "a724b8d6d7b12fe7",
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-prompt/dis@50.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b-keyword-lora-prompt",
+  "benchmark": "contextasr",
+  "condition": "none",
+  "n": 2062,
+  "sha256": "0c7fd3098ce297c0",
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/none.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b-keyword-lora-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@0",
+  "n": 1678,
+  "sha256": "1d7f2e52b8528ad2",
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/bias@0.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b-keyword-lora-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@50",
+  "n": 2062,
+  "sha256": "b19486886ca747ba",
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/bias@50.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b-keyword-lora-prompt",
+  "benchmark": "contextasr",
+  "condition": "dis@50",
+  "n": 2062,
+  "sha256": "9364a0efc09f5d04",
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/dis@50.jsonl"
+ },
+ {
+  "system": "qwen3-asr-1.7b-keyword-lora-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@500",
+  "n": 2062,
+  "sha256": "3fae2af74a79026b",
+  "file": "results/hyps/contextasr/qwen3-asr-1.7b-keyword-lora-prompt/bias@500.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-prompt",
+  "benchmark": "contextasr",
+  "condition": "none",
+  "n": 2062,
+  "sha256": "1c49a411ff749880",
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/none.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@0",
+  "n": 1678,
+  "sha256": "c09a83b596877449",
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/bias@0.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@50",
+  "n": 2062,
+  "sha256": "aab9dc2a3943a9b8",
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/bias@50.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-prompt",
+  "benchmark": "contextasr",
+  "condition": "bias@500",
+  "n": 2062,
+  "sha256": "c9266ad1f8b1bd28",
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/bias@500.jsonl"
+ },
+ {
+  "system": "nemotron-3.5-transcribe-30b-prompt",
+  "benchmark": "contextasr",
+  "condition": "dis@50",
+  "n": 2062,
+  "sha256": "bf282e9131de4541",
+  "file": "results/hyps/contextasr/nemotron-3.5-transcribe-30b-prompt/dis@50.jsonl"
+ },
+ {
+  "system": "azure-ai-speech-phrase-list",
+  "benchmark": "contextasr",
+  "condition": "none",
+  "n": 2062,
+  "sha256": "773bb5450595d658",
+  "file": "results/hyps/contextasr/azure-ai-speech-phrase-list/none.jsonl"
+ },
+ {
+  "system": "azure-ai-speech-phrase-list",
+  "benchmark": "contextasr",
+  "condition": "bias@50",
+  "n": 2062,
+  "sha256": "3e1990056243ffe7",
+  "file": "results/hyps/contextasr/azure-ai-speech-phrase-list/bias@50.jsonl"
+ },
+ {
+  "system": "azure-ai-speech-phrase-list",
+  "benchmark": "contextasr",
+  "condition": "bias@500",
+  "n": 2062,
+  "sha256": "7f5309f9233f35ac",
+  "file": "results/hyps/contextasr/azure-ai-speech-phrase-list/bias@500.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe-custom-vocabulary",
+  "benchmark": "contextasr",
+  "condition": "none",
+  "n": 2062,
+  "sha256": "12a7a40d507d7924",
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/none.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe-custom-vocabulary",
+  "benchmark": "contextasr",
+  "condition": "bias@0",
+  "n": 1678,
+  "sha256": "5dc280cb96ed2c63",
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/bias@0.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe-custom-vocabulary",
+  "benchmark": "contextasr",
+  "condition": "bias@50",
+  "n": 2062,
+  "sha256": "1a4a1c0451d952e4",
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/bias@50.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe-custom-vocabulary",
+  "benchmark": "contextasr",
+  "condition": "bias@500",
+  "n": 2062,
+  "sha256": "1ad5afaeea4554c5",
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/bias@500.jsonl"
+ },
+ {
+  "system": "gemini-3.5-transcribe-custom-vocabulary",
+  "benchmark": "contextasr",
+  "condition": "dis@50",
+  "n": 2062,
+  "sha256": "0cfd67ddedaa8cca",
+  "file": "results/hyps/contextasr/gemini-3.5-transcribe-custom-vocabulary/dis@50.jsonl"
+ }
+]

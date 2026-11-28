@@ -1,0 +1,4 @@
+numpy
+editdistance
+khammoon @ git+https://github.com/warit-s/khammoon-segmenter
+huggingface_hub

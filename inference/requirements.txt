@@ -1,0 +1,5 @@
+nemo_toolkit[asr]>=2.5
+torch>=2.5
+torchaudio
+soundfile
+huggingface_hub
