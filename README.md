@@ -39,8 +39,8 @@ python -m normalization.score results/hyps/gigaspeech2-typhoon/*.jsonl          
 
 ## Headline results
 
-Macro CER in %, raw (whitespace removed only) / norm. (canonical form, see `normalization/`). Full tables with every
-baseline: `results/tables/README.md`.
+Macro CER in %, raw (whitespace removed only) / norm. (canonical form, see `normalization/`; the report's tables use norm.).
+LOTUSDIS is the mean over the three close microphones of the test set. Full tables with every baseline: `results/tables/README.md`.
 
 | model | params | gigaspeech2-typhoon | TVSpeech | LOTUSDIS (close mics) |
 |---|---|---|---|---|
@@ -50,16 +50,31 @@ baseline: `results/tables/README.md`.
 | Typhoon ASR Real-time | 115M | 6.89 / 5.50 | 9.92 / 7.23 | 32.50 / 29.32 |
 | Typhoon Whisper Large V3 | 1.55B | 4.69 / 4.51 | 6.32 / 4.74 | 32.76 / 26.41 |
 
-Keyword boosting on thai-contextasr-bench (bias@50: the spoken entities plus 50 unspoken distractors), benchmark scorer:
+Keyword boosting on thai-contextasr-bench (bias@50: the spoken entities plus 50 unspoken distractors); recall and P(FA) from the benchmark scorer, CER normalized as in the report:
 
 | system | CER | entity recall | P(FA) per distractor |
 |---|---|---|---|
-| Typhoon ASR Edge, no list | 6.19 | 32.7 % | – |
-| Typhoon ASR Edge + Typhoon Keyword Boosting | 4.37 | 87.8 % | 0.03 % |
-| Gemini 3.5 Transcribe + custom vocabulary | 2.38 | 90.6 % | 0.01 % |
-| Azure AI Speech + phrase list | 4.45 | 56.4 % | 0.01 % |
+| Typhoon ASR Edge, no list | 6.65 | 32.7 % | – |
+| Typhoon ASR Edge + Typhoon Keyword Boosting | 4.85 | 87.8 % | 0.03 % |
+| Gemini 3.5 Transcribe + custom vocabulary | 2.76 | 90.6 % | 0.01 % |
+| Azure AI Speech + phrase list | 4.65 | 56.4 % | 0.01 % |
 
-## Licence
+## Model files on the Hub
+
+Each model repository holds the NeMo checkpoint, the tokenizer, the released keyword-boosting verifier
+(`keyword_boosting/verifier_v5.json`) and the transliterator weights (`keyword_boosting/translit_nn.pt`) that
+`boosting/` loads by default, reference transcripts for parity checks (`eval/`), and `training_config.json`.
+
+## Licence and citation
 
 Code: Apache-2.0. Model weights: CC-BY-SA-4.0 (see the model cards). `normalization/fairasr` is vendored under its own
 Apache-2.0 licence; the thai-contextasr-bench scorer is downloaded from the benchmark repository at run time.
+
+```bibtex
+@techreport{typhoonasredge2026,
+  title  = {Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with Decode-Time Keyword Boosting},
+  author = {Sirichotedumrong, Warit and Na-Thalang, Adisai and Wani, Shah Faisal and Samutsin, Tanawin and Sripaisarnmongkol, Sittipong},
+  institution = {Typhoon, SCB DataX},
+  year   = {2026}
+}
+```
