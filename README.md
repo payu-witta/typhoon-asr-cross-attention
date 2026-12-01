@@ -1,10 +1,11 @@
 # Typhoon ASR Edge
 
-Companion repository of the technical report *Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with
-Decode-Time Keyword Boosting* (Typhoon, SCB DataX, 2026). It holds the Python inference code, the reference
+Companion repository of the technical report [*Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with
+Decode-Time Keyword Boosting*](https://arxiv.org/abs/2611.39339) (Typhoon, SCB DataX, 2026; arXiv:2611.39339). It holds the Python inference code, the reference
 implementation of Typhoon Keyword Boosting, the convention-fair scoring code, and every system output behind the
 report's result tables, so that each number can be re-scored.
 
+- Paper: [arXiv:2611.39339](https://arxiv.org/abs/2611.39339)
 - Models: [typhoon-ai/typhoon-asr-edge](https://huggingface.co/typhoon-ai/typhoon-asr-edge) (offline, 33M) and
   [typhoon-ai/typhoon-asr-edge-streaming](https://huggingface.co/typhoon-ai/typhoon-asr-edge-streaming)
   (0.96 s / 0.48 s look-ahead and full-context modes in one checkpoint), CC-BY-SA-4.0
@@ -71,10 +72,13 @@ Code: Apache-2.0. Model weights: CC-BY-SA-4.0 (see the model cards). `normalizat
 Apache-2.0 licence; the thai-contextasr-bench scorer is downloaded from the benchmark repository at run time.
 
 ```bibtex
-@techreport{typhoonasredge2026,
-  title  = {Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with Decode-Time Keyword Boosting},
-  author = {Sirichotedumrong, Warit and Na-Thalang, Adisai and Wani, Shah Faisal and Samutsin, Tanawin and Sripaisarnmongkol, Sittipong},
-  institution = {Typhoon, SCB DataX},
-  year   = {2026}
+@misc{typhoonasredge2026,
+  title         = {Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with Decode-Time Keyword Boosting},
+  author        = {Sirichotedumrong, Warit and Na-Thalang, Adisai and Wani, Shah Faisal and Samutsin, Tanawin and Sripaisarnmongkol, Sittipong},
+  year          = {2026},
+  eprint        = {2611.39339},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2611.39339}
 }
 ```
