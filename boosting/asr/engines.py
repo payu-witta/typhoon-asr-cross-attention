@@ -55,7 +55,7 @@ def load_hybrid(device: str = "cpu", threads: int = 1, beam: int = 1, nbest: boo
     att_context: for the streaming checkpoint, the attention context to decode with ([130, 12], [70, 6] or [-1, -1])."""
     torch.set_num_threads(threads)
     from nemo.collections.asr.models import EncDecHybridRNNTCTCBPEModel
-    m = EncDecHybridRNNTCTCBPEModel.restore_from(nemo_path(), map_location=device).eval()
+    m = EncDecHybridRNNTCTCBPEModel.restore_from(nemo_path(), map_location=device).to(device).eval()
     if att_context is not None:
         m.encoder.set_default_att_context_size(list(att_context))
     dc = m.cfg.decoding
@@ -83,9 +83,10 @@ class HybridEngine:
 
     @torch.no_grad()
     def encode(self, wavs: list[np.ndarray]):
-        lens = torch.tensor([len(w) for w in wavs]); x = torch.zeros(len(wavs), int(lens.max()))
+        dev = next(self.m.parameters()).device
+        lens = torch.tensor([len(w) for w in wavs], device=dev); x = torch.zeros(len(wavs), int(lens.max()), dtype=torch.float32, device=dev)
         for i, w in enumerate(wavs):
-            x[i, : len(w)] = torch.as_tensor(w)
+            x[i, : len(w)] = torch.as_tensor(w, dtype=torch.float32, device=dev)
         feat, fl = self.m.preprocessor(input_signal=x, length=lens)
         return self.m.encoder(audio_signal=feat, length=fl)          # (B, D, T), (B,)
 
@@ -142,5 +143,5 @@ class HybridEngine:
         return self.sp.decode(out)
 
 
-def load(threads: int = 1, beam: int = 1, ctc_weight: float = 0.0, att_context=None) -> HybridEngine:
-    return HybridEngine(load_hybrid(threads=threads, beam=beam, nbest=ctc_weight > 0, att_context=att_context), ctc_weight)
+def load(threads: int = 1, beam: int = 1, ctc_weight: float = 0.0, att_context=None, device: str = "cpu") -> HybridEngine:
+    return HybridEngine(load_hybrid(device=device, threads=threads, beam=beam, nbest=ctc_weight > 0, att_context=att_context), ctc_weight)

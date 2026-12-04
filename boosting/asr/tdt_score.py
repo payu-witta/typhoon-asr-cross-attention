@@ -87,22 +87,23 @@ class TDTScorer:
     @torch.no_grad()
     def logliks(self, enc: np.ndarray, texts: list[str]) -> list[float]:
         """enc: [T, D] encoder output of one utterance; texts: hypotheses to score."""
-        f = self.m.joint.project_encoder(torch.as_tensor(enc, dtype=torch.float32)[None])    # [1,T,H]
+        dev = next(self.m.parameters()).device
+        f = self.m.joint.project_encoder(torch.as_tensor(enc, dtype=torch.float32, device=dev)[None])    # [1,T,H]
         out = []
         for text in texts:
             ids = self.sp.encode(text.strip())
-            y = torch.tensor([ids], dtype=torch.long)
+            y = torch.tensor([ids], dtype=torch.long, device=dev)
             g, _ = self.m.decoder.predict(y if ids else None, state=None, add_sos=True, batch_size=1)  # [1,U+1,H]
             g = self.m.joint.project_prednet(g)
             logits = self.m.joint.joint_net(f[:, :, None, :] + g[:, None, :, :])[0]              # [T,U+1,V+1+D]
             lt = torch.log_softmax(logits[..., : -self.nd] if self.nd else logits, -1)
             U = len(ids)
-            blank = lt[:, :, self.blank].numpy().astype(np.float64)
-            tok = (lt[:, torch.arange(U), torch.tensor(ids, dtype=torch.long)].numpy().astype(np.float64)
+            blank = lt[:, :, self.blank].cpu().numpy().astype(np.float64)
+            tok = (lt[:, torch.arange(U, device=dev), torch.tensor(ids, dtype=torch.long, device=dev)].cpu().numpy().astype(np.float64)
                    if U else np.zeros((lt.shape[0], 0)))
             if self.nd:
                 ld = torch.log_softmax(logits[..., -self.nd:], -1)
-                out.append(float(_forward(blank, tok, ld.numpy().astype(np.float64), self.durs)))
+                out.append(float(_forward(blank, tok, ld.cpu().numpy().astype(np.float64), self.durs)))
             else:
                 out.append(float(_forward_rnnt(blank, tok)))
         return out
