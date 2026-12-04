@@ -8,7 +8,8 @@ All upstream model code, inference utilities, normalization tools, bundled hypot
 
 ---
 
-> **TL;DR:** Our acoustic–keyword cross-attention approach improves Typhoon ASR Edge’s entity recall on real Thai speech from **78.59% to 87.02%**, with fewer false alarms under grouped cross-validation.
+## TL;DR
+### Our acoustic–keyword cross-attention approach improves Typhoon ASR Edge’s entity recall on real Thai speech from **78.59% to 87.02%**, with fewer false alarms under grouped cross-validation.
 
 ---
 
