@@ -1,0 +1,364 @@
+{
+  "dataset_repo": "wayu-ai/thai-contextasr-bench",
+  "dataset_sha": "84e309935208cca72ce4a19b073dc450515febad",
+  "utterances_jsonl_sha256": "ca1640b4023024ae837a74aaa2f39c0ada0d8272b0fd903eb8894981f766d24b",
+  "bias_lists_gz_sha256": "dad80ee6a82f32f97ffea3e230192fcda26baa61e22b4dd1e218be71a09edd42",
+  "index_convention": {
+    "primary": "0-based row index in data/utterances.jsonl (even: i % 2 == 0 -> dev, odd: i % 2 == 1 -> confirmation pool)",
+    "rationale": "Matches eval/score_contextasr.py input file and exact 2,062/2,062 ordering of all bundled Typhoon hypothesis files; splits real (341/341) and synth (690/690) evenly.",
+    "verification_status": "UNVERIFIED_WITH_RESPECT_TO_AUTHOR_TRAINING_LABELS",
+    "caveat": "No author-provided split manifest exists; data/train.parquet has a different row order (988/2062 parity agreement) and 0-based vs 1-based swaps halves. Confirmation is strictly locked against Milestone 2 tuning, while zero Section 3.2 acoustic training overlap cannot be independently proven."
+  },
+  "exclusions_from_confirmation": {
+    "m1_debugging_exposed_odd_count": 49,
+    "m1_debugging_exposed_sources": [
+      "DATA_EXPOSURE.md (Lead 13 debugged utt_ids + scientist-infer 20-utt pilot utts[0:20])",
+      "workers/scientist-scorer/VERIFICATION_REPORT_v1.md Section 5 (all 82 logged utt_ids)"
+    ],
+    "cross_split_exact_text_dup_odd_count": 49,
+    "total_excluded_odd_count": 98,
+    "m1_exposed_odd_ids": [
+      "a-0-333",
+      "a-0-108",
+      "a-1-0",
+      "a-1-166",
+      "a-1-346",
+      "a-10-81",
+      "a-10-103",
+      "a-11-41",
+      "a-11-131",
+      "a-11-184",
+      "a-23-185",
+      "a-4-101",
+      "a-19-656",
+      "a-16-25",
+      "c-validation-0264",
+      "c-test-0080",
+      "c-test-0113",
+      "c-test-0534",
+      "c-test-0050",
+      "c-validation-0223",
+      "b-d-0046",
+      "b-d-0081",
+      "b-e-0076",
+      "b-f-0042",
+      "b-f-0048",
+      "b-h-0010",
+      "b-h-0016",
+      "b-h-0030",
+      "b-i-0015",
+      "b-i-0019",
+      "b-i-0061",
+      "b-h-0072",
+      "b-i-0104",
+      "b-f-0108",
+      "b-f-0112",
+      "b-f-0121",
+      "b-f-0127",
+      "b-f-0131",
+      "b-f-0146",
+      "b-h-0127",
+      "b-h-0156",
+      "b-h-0164",
+      "b-i-0156",
+      "b-i-0210",
+      "b-j-0049",
+      "b-j-0053",
+      "b-h-0237",
+      "b-i-0267",
+      "b-i-0287"
+    ],
+    "cross_split_exact_text_dup_odd_ids": [
+      "c-validation-0001",
+      "c-validation-0003",
+      "c-validation-0013",
+      "c-validation-0015",
+      "c-validation-0017",
+      "c-validation-0019",
+      "c-validation-0021",
+      "c-validation-0026",
+      "c-validation-0029",
+      "c-validation-0035",
+      "c-validation-0041",
+      "c-validation-0055",
+      "c-validation-0058",
+      "c-validation-0065",
+      "c-validation-0076",
+      "c-validation-0091",
+      "c-validation-0094",
+      "c-validation-0028",
+      "c-validation-0037",
+      "c-validation-0061",
+      "c-validation-0067",
+      "c-validation-0095",
+      "c-validation-0115",
+      "c-validation-0117",
+      "c-validation-0132",
+      "c-validation-0135",
+      "c-validation-0139",
+      "c-validation-0148",
+      "c-validation-0153",
+      "c-validation-0167",
+      "c-validation-0180",
+      "c-validation-0195",
+      "c-validation-0212",
+      "c-validation-0236",
+      "c-validation-0272",
+      "c-validation-0275",
+      "c-validation-0314",
+      "c-validation-0322",
+      "c-validation-0052",
+      "c-validation-0124",
+      "c-validation-0133",
+      "c-validation-0163",
+      "c-validation-0174",
+      "c-validation-0181",
+      "c-validation-0189",
+      "c-validation-0191",
+      "c-validation-0208",
+      "c-validation-0216",
+      "c-validation-0221"
+    ],
+    "head80_bundled_model_output_only_in_conf_count": 29
+  },
+  "manifest_sha256": {
+    "dev_ids.txt": "ccddb7cba25a668c13bbac1a8e565cd816e869a01841425e041f9cf34d1ff04c",
+    "confirmation_ids.txt": "acd1a236ffab686821b8e0fa56e592470413d400b4383493cd4a73aca3556845",
+    "excluded_odd_ids.txt": "57b23a9097ff47711bdefacf903354c5e6cbdfca447f296462438a829042dc58",
+    "m1_exposed_all_ids.txt": "7513c194914cbc9c1440cf0a2ecf2d1006c7120f6baf93ffdfdd96ca2aff70e2"
+  },
+  "stats": {
+    "full_2062": {
+      "all": {
+        "n_utts": 2062,
+        "n_entity_bearing": 1678,
+        "n_entity_free": 384,
+        "gold_mentions": 2771,
+        "gold_listed_thai": 2095,
+        "gold_listed_latin": 676,
+        "bias50_scored_slots": 103071,
+        "domains": {
+          "None": 1260,
+          "Medical": 187,
+          "Finance": 259,
+          "Retail": 293,
+          "Legal": 63
+        },
+        "prefixes": {
+          "a": 256,
+          "c": 426,
+          "b": 1380
+        }
+      },
+      "real": {
+        "n_utts": 682,
+        "n_entity_bearing": 298,
+        "n_entity_free": 384,
+        "gold_mentions": 439,
+        "gold_listed_thai": 331,
+        "gold_listed_latin": 108,
+        "bias50_scored_slots": 34095,
+        "domains": {
+          "None": 682
+        },
+        "prefixes": {
+          "a": 256,
+          "c": 426
+        }
+      },
+      "synth": {
+        "n_utts": 1380,
+        "n_entity_bearing": 1380,
+        "n_entity_free": 0,
+        "gold_mentions": 2332,
+        "gold_listed_thai": 1764,
+        "gold_listed_latin": 568,
+        "bias50_scored_slots": 68976,
+        "domains": {
+          "None": 578,
+          "Medical": 187,
+          "Finance": 259,
+          "Retail": 293,
+          "Legal": 63
+        },
+        "prefixes": {
+          "b": 1380
+        }
+      }
+    },
+    "dev": {
+      "all": {
+        "n_utts": 1031,
+        "n_entity_bearing": 840,
+        "n_entity_free": 191,
+        "gold_mentions": 1381,
+        "gold_listed_thai": 1056,
+        "gold_listed_latin": 325,
+        "bias50_scored_slots": 51537,
+        "domains": {
+          "None": 630,
+          "Medical": 93,
+          "Finance": 130,
+          "Retail": 146,
+          "Legal": 32
+        },
+        "prefixes": {
+          "a": 128,
+          "c": 213,
+          "b": 690
+        }
+      },
+      "real": {
+        "n_utts": 341,
+        "n_entity_bearing": 150,
+        "n_entity_free": 191,
+        "gold_mentions": 214,
+        "gold_listed_thai": 167,
+        "gold_listed_latin": 47,
+        "bias50_scored_slots": 17047,
+        "domains": {
+          "None": 341
+        },
+        "prefixes": {
+          "a": 128,
+          "c": 213
+        }
+      },
+      "synth": {
+        "n_utts": 690,
+        "n_entity_bearing": 690,
+        "n_entity_free": 0,
+        "gold_mentions": 1167,
+        "gold_listed_thai": 889,
+        "gold_listed_latin": 278,
+        "bias50_scored_slots": 34490,
+        "domains": {
+          "None": 289,
+          "Medical": 93,
+          "Finance": 130,
+          "Retail": 146,
+          "Legal": 32
+        },
+        "prefixes": {
+          "b": 690
+        }
+      }
+    },
+    "confirmation": {
+      "all": {
+        "n_utts": 933,
+        "n_entity_bearing": 796,
+        "n_entity_free": 137,
+        "gold_mentions": 1306,
+        "gold_listed_thai": 988,
+        "gold_listed_latin": 318,
+        "bias50_scored_slots": 46634,
+        "domains": {
+          "None": 558,
+          "Medical": 86,
+          "Finance": 121,
+          "Retail": 139,
+          "Legal": 29
+        },
+        "prefixes": {
+          "a": 114,
+          "c": 158,
+          "b": 661
+        }
+      },
+      "real": {
+        "n_utts": 272,
+        "n_entity_bearing": 135,
+        "n_entity_free": 137,
+        "gold_mentions": 202,
+        "gold_listed_thai": 151,
+        "gold_listed_latin": 51,
+        "bias50_scored_slots": 13598,
+        "domains": {
+          "None": 272
+        },
+        "prefixes": {
+          "a": 114,
+          "c": 158
+        }
+      },
+      "synth": {
+        "n_utts": 661,
+        "n_entity_bearing": 661,
+        "n_entity_free": 0,
+        "gold_mentions": 1104,
+        "gold_listed_thai": 837,
+        "gold_listed_latin": 267,
+        "bias50_scored_slots": 33036,
+        "domains": {
+          "None": 286,
+          "Medical": 86,
+          "Finance": 121,
+          "Retail": 139,
+          "Legal": 29
+        },
+        "prefixes": {
+          "b": 661
+        }
+      }
+    },
+    "excluded_odd": {
+      "all": {
+        "n_utts": 98,
+        "n_entity_bearing": 42,
+        "n_entity_free": 56,
+        "gold_mentions": 84,
+        "gold_listed_thai": 51,
+        "gold_listed_latin": 33,
+        "bias50_scored_slots": 4900,
+        "domains": {
+          "None": 72,
+          "Medical": 8,
+          "Finance": 8,
+          "Retail": 8,
+          "Legal": 2
+        },
+        "prefixes": {
+          "a": 14,
+          "c": 55,
+          "b": 29
+        }
+      },
+      "real": {
+        "n_utts": 69,
+        "n_entity_bearing": 13,
+        "n_entity_free": 56,
+        "gold_mentions": 23,
+        "gold_listed_thai": 13,
+        "gold_listed_latin": 10,
+        "bias50_scored_slots": 3450,
+        "domains": {
+          "None": 69
+        },
+        "prefixes": {
+          "a": 14,
+          "c": 55
+        }
+      },
+      "synth": {
+        "n_utts": 29,
+        "n_entity_bearing": 29,
+        "n_entity_free": 0,
+        "gold_mentions": 61,
+        "gold_listed_thai": 38,
+        "gold_listed_latin": 23,
+        "bias50_scored_slots": 1450,
+        "domains": {
+          "None": 3,
+          "Medical": 8,
+          "Finance": 8,
+          "Retail": 8,
+          "Legal": 2
+        },
+        "prefixes": {
+          "b": 29
+        }
+      }
+    }
+  }
+}
