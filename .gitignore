@@ -7,3 +7,4 @@ boosting/models/
 *.pt
 .env
 *.metrics.json
+.work/
