@@ -8,6 +8,10 @@ All upstream model code, inference utilities, normalization tools, bundled hypot
 
 ---
 
+> **TL;DR:** Our acoustic–keyword cross-attention approach improves Typhoon ASR Edge’s entity recall on real Thai speech from **78.59% to 87.02%**, with fewer false alarms under grouped cross-validation.
+
+---
+
 ## Key Takeaways (Two-Minute Summary)
 
 1. **Clean Baseline Reproduction & Context-Pooling Diagnosis:** Independent fresh inference of offline 33M `typhoon-ai/typhoon-asr-edge` on all `2,062` utterances of `wayu-ai/thai-contextasr-bench` achieves **`89.93%` entity recall** (`2,492/2,771`, `4.783%` norm. CER, `0.0320%` P(FA)) under clean per-condition decoding, compared to `87.80%` (`2,433/2,771`, `4.851%` norm. CER) in the bundled `bias@50.jsonl`. We isolate and reproduce the exact cause to 16-digit parity: the bundled output pooled `bias@50` and `dis@50` loose candidates together inside `asr.verify.extra_features()`.
